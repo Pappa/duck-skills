@@ -1,6 +1,7 @@
 ---
 name: spike-duck
 description: Investigate and research a question against high-trust primary sources and capture the results as a Markdown file. Use when the user wants a time-boxed spike, deep research, docs or API facts gathered, reading legwork delegated to a background agent, or when the user invokes spike-duck.
+disable-model-invocation: false
 ---
 
 Spin up a **background agent** to run the spike, so you keep working while it reads.

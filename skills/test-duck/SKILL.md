@@ -1,7 +1,7 @@
 ---
 name: test-duck
 description: Test-driven development (red → green). Invoked by dev-duck or when the user explicitly requests TDD — not a standalone implementation entry point.
-disable-model-invocation: true
+disable-model-invocation: false
 ---
 
 # Test-Driven Development

@@ -3,7 +3,7 @@ name: review-duck
 description: >-
   Review changes since a fixed point (commit, branch, tag, merge-base) on Standards
   and Spec. Use for a branch, PR, WIP diff, review since X, or dev-duck session baseline review.
-disable-model-invocation: true
+disable-model-invocation: false
 ---
 
 Two-axis review of the diff between `HEAD` and a fixed point the user supplies:

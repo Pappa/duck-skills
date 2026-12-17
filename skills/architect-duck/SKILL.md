@@ -1,7 +1,7 @@
 ---
 name: architect-duck
 description: Design and re-design software systems. Keep the code, documentation, domain-model and architectural decisions (ADRs) aligned and up to date.
-disable-model-invocation: true
+disable-model-invocation: false
 ---
 
 # Architect duck

@@ -53,21 +53,36 @@ Used by **epic-duck**, **rubber-duck**, or **dev-duck**:
 | `amigo-duck` | Backlog ticket quality before publish |
 | `spike-duck` | Time-boxed investigation; findings as Markdown |
 
-## Typical planning flow
+## Typical workflows
 
 ```mermaid
 flowchart LR
-  big[Large or unclear work]
-  small[Single-session outcome]
-  plan[Feature plan]
-  children[Decisions tasks spikes]
-  ed[epic-duck]
-  rd[rubber-duck]
-  big --> ed --> plan --> children
-  small --> rd --> children
+    bootstrap["Bootstrap (once per repo)"]
+    setup[setup-duck-skills]
+  
+    bootstrap --> setup
+    
+    big[Large / unclear work]
+    small[Single-session outcome]
+    plan[Feature plans]
+    decision[Decisions]
+    dev_types[Tasks / Spikes]
+
+    epic[epic-duck]
+    rubber[rubber-duck]
+
+    dev[dev-duck]
+
+    big --> epic
+    epic --> plan
+    plan -->|resolve| decision
+    plan -->|create| dev_types
+    small --> rubber -->|create| dev_types
+    empty:::hidden ~~~ dev -->|resolve| dev_types
+
+    classDef hidden display: none;
 ```
 
-- **epic-duck** — Plan a large or complex epic; resolve **decisions**; publish **tasks** and **spikes** under the plan.
-- **rubber-duck** — one session: shared understanding, domain docs, or backlog **`Type: task`** / **`Type: spike`** (not **`epic-duck:plan`** or **`epic-duck:decision`**).
-
-Implementation **tasks** from the backlog are implemented with **dev-duck**.
+- **epic-duck** — Plan a large or complex epic; resolve **decisions**; create **tasks** and **spikes** under the plan.
+- **rubber-duck** — one session: form a shared understanding, domain docs, or backlog; create **tasks** and **spikes** under the plan.
+- **dev-duck** — Implement **tasks** from the backlog.

@@ -1,7 +1,7 @@
 ---
 name: question-duck
 description: Round-based Q&A to remove ambiguities and reach a shared understanding with the user.
-disable-model-invocation: true
+disable-model-invocation: false
 ---
 
 Interrogate a plan or design using a thorough, round-based Q&A interview until all assumptions are documented, no ambiguities remain, and a shared understanding with the user is reached. Use this skill when refining an epic, resolving a planning decision, or sharpening a design before making changes to docs, requirements, backlog items, or code.

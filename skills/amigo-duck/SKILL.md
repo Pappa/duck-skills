@@ -1,6 +1,7 @@
 ---
 name: amigo-duck
 description: Reviews backlog tickets and requirements before being published — fit to the user's request, completeness, unambiguous acceptance criteria, ISO 24495 plain language, and Agile INVEST criteria.
+disable-model-invocation: false
 ---
 
 # amigo-duck
