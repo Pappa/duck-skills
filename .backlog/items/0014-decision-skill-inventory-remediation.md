@@ -1,16 +1,16 @@
 Type: epic-duck:decision
 Status: resolved
 Plan: [0001-plan-duck-skills-planning-refinement.md](0001-plan-duck-skills-planning-refinement.md)
-Overview: Decide how to close every open skill/doc discrepancy from spike 0003 (v2.4).
+Overview: Decide how to close every open skill/doc discrepancy from spike 0003 (v2.0).
 Blocked by:
 
 ## Question
 
-For each open finding from skill inventory spike **0003** ([v2.4 synthesis](../spikes/0003-skill-inventory-v2.4.md); detail in [v2.1](../spikes/0003-skill-inventory-v2.1.md)–[v2.3](../spikes/0003-skill-inventory-v2.3.md)), what is the **disposition** (fix now, defer with owner, or explicitly accept as-is) and **what changes** (file paths, wording rules)?
+For each open finding from skill inventory spike **0003** [v2.0 synthesis](../spikes/0003-skill-inventory-v2.0.md); what is the **disposition** (fix now, defer with owner, or explicitly accept as-is) and **what changes** (file paths, wording rules)?
 
 Resolution must produce a single **`## Answer`** that addresses **every row** below. For each row: **disposition**, **owner artefact** (skill, doc, backlog item, or none), and **acceptance** (how we know it is done). Do **not** re-litigate ADR 0001 shapes or re-open **0004** choreography intent — only align skills and docs to **0004** and current canon.
 
-### Register (v2.4 — required)
+### Register (v2.0 — required)
 
 | ID | Severity | Topic |
 |----|----------|-------|
@@ -44,7 +44,7 @@ Resolution must produce a single **`## Answer`** that addresses **every row** be
 - **triage** behaviour and activation — decision **0006**
 - **Eval harness** — out of scope on plan **0001**
 - **v1 C1–C2** — already resolved (ADR 0001); no action unless Answer records “verified closed”
-- **R9** / v2.4 “resolved since v1” rows — confirm closed only; no new design
+- **R9** / v2.0 “resolved since v1” rows — confirm closed only; no new design
 
 ### Cross-cutting rules the Answer must state
 
@@ -76,7 +76,7 @@ Resolution must produce a single **`## Answer`** that addresses **every row** be
 | Axis | Result |
 |------|--------|
 | Fit | Matches user intent: one decision to disposition all spike 0003 open findings. |
-| Complete | Enumerates v2.4 register, v2.1 extras, cosmetic L3; boundaries to 0006 and eval out-of-scope are explicit. |
+| Complete | Enumerates v2.0 register, v2.1 extras, cosmetic L3; boundaries to 0006 and eval out-of-scope are explicit. |
 | Plain language | Tables scan by ID; resolution outputs are defined (disposition, artefact, acceptance). |
 | INVEST | Decision-sized; testable Answer checklist per row. |
 

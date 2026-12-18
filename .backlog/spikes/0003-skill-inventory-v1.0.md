@@ -1,4 +1,4 @@
-Spike: [0003-spike-skill-inventory.md](../items/0003-spike-skill-inventory.md)
+Spike: [0003-spike-skill-inventory-v1.0.md](../items/0003-spike-skill-inventory-v1.0.md)
 
 # Skill inventory (planning duck-skills)
 

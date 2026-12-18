@@ -6,7 +6,7 @@ Blocked by:
 
 ## Problem Statement
 
-Spike **0003** (v2.4) and decision **[0014](0014-decision-skill-inventory-remediation.md)** record open drift between skills, README, setup seeds, resolved decisions **0002** / **0004**, spike **0011**, and backlog canon. Agents can mis-route rubber vs epic work or publish the wrong `Type:` until remediation lands.
+Spike **0003** (v2.0) and decision **[0014](0014-decision-skill-inventory-remediation.md)** record open drift between skills, README, setup seeds, resolved decisions **0002** / **0004**, spike **0011**, and backlog canon. Agents can mis-route rubber vs epic work or publish the wrong `Type:` until remediation lands.
 
 ## Description
 

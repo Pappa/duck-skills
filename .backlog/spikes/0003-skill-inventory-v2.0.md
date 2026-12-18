@@ -1,8 +1,8 @@
-Spike: [0003-spike-skill-inventory.md](../items/0003-spike-skill-inventory.md)
+Spike: [0003-spike-skill-inventory-v1.0.md](../items/0003-spike-skill-inventory-v1.0.md)
 
-# Skill inventory v2.4 — synthesis (parallel runs v2.1–v2.3)
+# Skill inventory v2.0 — synthesis (parallel runs v2.1–v2.3)
 
-**Version:** v2.4 — consolidates three concurrent re-reads ([v2.1](./0003-skill-inventory-v2.1.md), [v2.2](./0003-skill-inventory-v2.2.md), [v2.3](./0003-skill-inventory-v2.3.md)). Historical baseline: [v1](./0003-skill-inventory.md) (pre–ADR 0001; unchanged).
+**Version:** v2.0 — consolidates three concurrent re-reads. Historical baseline: [v1](./0003-skill-inventory.md) (pre–ADR 0001; unchanged).
 
 ## TLDR
 
@@ -79,7 +79,7 @@ Solid = stated in orchestrator `SKILL.md`. Dashed = **0004** only.
 
 ## Relation to v1
 
-| v1 finding | v2.4 status |
+| v1 finding | v2.0 status |
 |------------|-------------|
 | C1–C2 epic vs backlog spike/`Type` | **Resolved** (ADR 0001) |
 | epic primary backlog writer | **Still true** |
@@ -94,7 +94,7 @@ Solid = stated in orchestrator `SKILL.md`. Dashed = **0004** only.
 | Skills | `.cursor/skills/*/SKILL.md` |
 | Tracker SSOT | `docs/agents/backlog.md`, `docs/adr/0001-backlog-ticket-shapes.md` |
 | Choreography | `.backlog/items/0004-decision-planning-pipeline-choreography.md` |
-| Parallel runs | [v2.1](./0003-skill-inventory-v2.1.md), [v2.2](./0003-skill-inventory-v2.2.md), [v2.3](./0003-skill-inventory-v2.3.md) |
+| Parallel run synthesis | [v2.0](./0003-skill-inventory-v2.0.md) |
 
 ---
 
@@ -118,4 +118,4 @@ Solid = stated in orchestrator `SKILL.md`. Dashed = **0004** only.
 - **v2.2** is the best **vocabulary guardrail** for agents editing backlog markdown (retired `Label:` vs `Status: ready`).
 - **v2.3** is the best **risk triage** view: agrees with v2.1 on **0004 vs SKILL** severity but disagrees with v2.2’s “no rubber/epic contradiction” framing.
 
-**Synthesis choice (v2.4):** treat **0004 vs orchestrator SKILL text** as **high** priority (v2.1 + v2.3), adopt v2.2’s **Status/Type** canon as settled, and keep v1 + v2.1 per-skill detail as reference appendices rather than duplicating full tables here.
+**Synthesis choice (v2.0):** treat **0004 vs orchestrator SKILL text** as **high** priority (v2.1 + v2.3), adopt v2.2’s **Status/Type** canon as settled, and keep v1 + v2.1 per-skill detail as reference appendices rather than duplicating full tables here.
