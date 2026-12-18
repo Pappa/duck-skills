@@ -74,7 +74,7 @@ Open children are listed in the tables — keep **Overview** and **Status** in s
 ```markdown
 Type: epic-duck:decision
 Status: needs-detail
-Plan: [0003-plan-auth.md](0003-plan-auth.md)
+Plan: [0001-plan-auth.md](0001-plan-auth.md)
 Overview: One sentence.
 Blocked by:
 
@@ -94,7 +94,7 @@ Unblocker:
 ```markdown
 Type: task
 Status: needs-detail
-Plan: [0003-plan-auth.md](0003-plan-auth.md)
+Plan: [0001-plan-auth.md](0001-plan-auth.md)
 Overview: One sentence.
 Blocked by:
 
@@ -112,7 +112,7 @@ Deliverable (`Status: ready` after **amigo-duck** **Approve**): **Problem Statem
 ```markdown
 Type: spike
 Status: needs-detail
-Plan: [0003-plan-auth.md](0003-plan-auth.md)
+Plan: [0001-plan-auth.md](0001-plan-auth.md)
 Overview: One sentence.
 Result: [0005-oauth.md](../spikes/0005-oauth.md)
 Blocked by:

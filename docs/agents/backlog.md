@@ -7,7 +7,7 @@ Plans, decisions, tasks, and spikes live under `.backlog/`. Rationale: `docs/adr
 ### Index
 
 - **Plan list**: `.backlog/epics.md` — markdown table with columns **Plan**, **Overview**, **Status**.
-  - **Plan**: link to the feature file, e.g. `[0003-plan-auth.md](items/0003-plan-auth.md)`.
+  - **Plan**: link to the feature file, e.g. `[0001-plan-auth.md](items/0001-plan-auth.md)`.
   - **Overview**: one sentence (same as **Destination** on the feature file).
   - **Status**: workflow value from `docs/agents/ticket-statuses.md`.
 
@@ -70,7 +70,7 @@ Remote: plan issue/work item tagged `epic-duck:plan`; local plan uses `Type: epi
 ```markdown
 Type: epic-duck:decision
 Status: needs-detail
-Plan: [0003-plan-auth.md](0003-plan-auth.md)
+Plan: [0001-plan-auth.md](0001-plan-auth.md)
 Overview: One sentence for the index table.
 Blocked by:
 
@@ -88,7 +88,7 @@ When the question is sharp enough to schedule resolution, set **`Status: ready`*
 ```markdown
 Type: task
 Status: needs-detail
-Plan: [0003-plan-auth.md](0003-plan-auth.md)
+Plan: [0001-plan-auth.md](0001-plan-auth.md)
 Overview: One sentence for the index table.
 Blocked by:
 
@@ -106,7 +106,7 @@ After **amigo-duck Verdict: Approve**, publish with **`Status: ready`** and:
 ```markdown
 Type: task
 Status: ready
-Plan: [0003-plan-auth.md](0003-plan-auth.md)
+Plan: [0001-plan-auth.md](0001-plan-auth.md)
 Overview: One sentence for the index table.
 Blocked by:
 
@@ -140,7 +140,7 @@ Blocked by:
 ```markdown
 Type: spike
 Status: needs-detail
-Plan: [0003-plan-auth.md](0003-plan-auth.md)
+Plan: [0001-plan-auth.md](0001-plan-auth.md)
 Overview: One sentence for the index table.
 Result: [0006-oauth.md](../spikes/0006-oauth.md)
 Blocked by:
