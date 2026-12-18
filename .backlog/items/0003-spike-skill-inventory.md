@@ -13,4 +13,4 @@ Does it contain information that is contradicted in the other skills, in the pro
 
 ## Comments
 
-Findings: [v1](../spikes/0003-skill-inventory.md); **v2 re-run** (2026-10): synthesis **[v2.0](../spikes/0003-skill-inventory-v2.0.md)**. v1 C1–C2 resolved via ADR 0001. Open: **0004** choreography vs epic/rubber `SKILL.md` (see v2.0).
+Findings: [v1](../spikes/0003-skill-inventory-v1.0.md); **v2 re-run** (2026-10): synthesis **[v2.0](../spikes/0003-skill-inventory-v2.0.md)**. v1 C1–C2 resolved via ADR 0001. Open: **0004** choreography vs epic/rubber `SKILL.md` (see v2.0).
